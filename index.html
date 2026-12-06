@@ -4,10 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>AşımDurdur: operatör aşım ücretleri karşılaştırması ve ücretsiz korunma tarifi</title>
-<meta name="description" content="Paket bitince binlerce lira aşım ücreti ödeyebilirsin. Operatörlerin aşım ücretlerini kaynaklı karşılaştır, iPhone ve Android'de aşımı ücretsiz durdurmayı öğren.">
-<meta property="og:title" content="Paket bitince binlerce lira aşım ücreti ödeyebilirsin">
-<meta property="og:description" content="Aşım ücretleri kaynaklı karşılaştırma ve uygulamasız, ücretsiz korunma tarifi.">
+<title>Aşım Ücreti Kapatma ve İade: Ücretsiz Durdurma | AşımDurdur</title>
+<meta name="description" content="Aşım ücreti nasıl kapatılır, iade alınır mı? İnternet bitince otomatik durdurmayı iPhone ve Android'de ücretsiz kur. Operatör ücretlerini gör.">
+<link rel="canonical" href="https://asimdurdur.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AşımDurdur">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://asimdurdur.github.io/">
+<meta property="og:title" content="Aşım Ücreti Kapatma ve İade: Ücretsiz Durdurma | AşımDurdur">
+<meta property="og:description" content="Aşım ücreti nasıl kapatılır, iade alınır mı? İnternet bitince otomatik durdurmayı iPhone ve Android'de ücretsiz kur. Operatör ücretlerini gör.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Aşım Ücreti Kapatma ve İade: Ücretsiz Durdurma | AşımDurdur">
+<meta name="twitter:description" content="Aşım ücreti nasıl kapatılır, iade alınır mı? İnternet bitince otomatik durdurmayı iPhone ve Android'de ücretsiz kur. Operatör ücretlerini gör.">
 <style>
 :root{
   --bg:#f5f6f8;--surface:#fff;--surface2:#ebeef2;--ink:#12161c;--mute:#535e6c;--line:#dde2e8;
@@ -237,7 +245,186 @@ code{font:600 .88em ui-monospace,SFMono-Regular,Menlo,monospace;background:var(-
 .srcs li{font-size:.88rem;padding:6px 0}
 .ad{display:none;margin:40px 0 0;min-height:100px}
 body>main>footer{margin:48px 0 40px;padding-top:20px;border-top:1px solid var(--line);font-size:.82rem;color:var(--mute)}
+a.opl{display:block;text-decoration:none;color:var(--ink)}
+a.opl h3{color:var(--acc)}
+a.opl p{margin-top:6px;font-size:.92rem;color:var(--mute)}
+a.opl:hover{border-color:var(--acc)}
+h3.part{font-size:1.2rem;margin-top:22px}
 </style>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Aşım ücreti nedir, ne kadar?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Paketin bittikten sonra kullandığın internet, dakika veya SMS için faturana eklenen ücrettir. Türk Telekom resmi tablosunda çoğu tarifede her 100 MB için 100 TL, aylık tavan 460 ile 1.000 TL. Turkcell ve Vodafone için resmi aşım tablosu bulamadık; kullanıcılar otomatik tanımlanan ek paketler bildiriyor."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Aşım ücreti iade alınır mı?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Garanti yok, sonuç operatöre ve olaya göre değişir. Onay vermediğin bir paket veya ücret için operatöre yazılı itiraz et ve kayıt numarası al. Sonuç alamazsan BTK'ya şikayet et."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Akıllı aşım paketi nedir, ücretli mi?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Kullanıcıların bildirdiğine göre Vodafone, paket bitince hatta otomatik bir aşım paketi tanımlayabiliyor (bildirilen: 500 MB için 175 ile 300 TL) ve bu paket ücretli. Resmi bir fiyat tablosu bulamadık. Hattında tanımlı mı ve nasıl kapatılır, operatörüne sor."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Aşım durdurma ücretsiz mi?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Genelde değil. Genel bir yasal hak yok; çoğu operatör aşım durdurmayı ücretli ek hizmet olarak satıyor veya yalnızca bazı gruplara ya da kampanyalara ücretsiz veriyor. Vodafone kullanıcıları ayda 49 ile 99 TL bildirdi; bize 119 TL teklif edildi. Resmi liste fiyatı bulamadık. Telefonundaki ücretsiz ayarlar aynı işi görür; adımlar yukarıda."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "İnternet bitince otomatik durdurma nasıl yapılır?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "iPhone'da Kestirmeler uygulamasında, operatörünün %80 uyarı mesajı gelince hücresel veriyi kapatan bir otomasyon kur. Android'de Ayarlar'dan fatura dönemini ve veri limitini ayarla; limit dolunca telefon mobil veriyi kapatır. Adımlar yukarıdaki animasyonlu rehberde. Bu bir garanti değil, kalıcı çözüm operatörün otomatik paketini kapatması."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Rakamlar güncel mi?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Türk Telekom rakamları operatörün resmi duyurusundan, 6 Aralık 2026'da kontrol edildi. Turkcell ve Vodafone için resmi bir aşım tablosu bulamadık; gösterilen tutarlar kullanıcıların bildirdiği faturalar."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SMS'lerimi görüyor musunuz?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Hayır. Otomasyon tamamen telefonunda çalışır, bu sayfaya hiçbir şey gönderilmez."
+   }
+  }
+ ]
+}</script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "HowTo",
+ "name": "iPhone'da internet bitince mobil veriyi otomatik durdurma",
+ "description": "Kestirmeler otomasyonuyla operatör uyarı SMS'i gelince hücresel veriyi kapat.",
+ "totalTime": "PT5M",
+ "estimatedCost": {
+  "@type": "MonetaryAmount",
+  "currency": "TRY",
+  "value": "0"
+ },
+ "step": [
+  {
+   "@type": "HowToStep",
+   "position": 1,
+   "name": "Kestirmeler uygulamasını aç",
+   "text": "Kestirmeler uygulamasını aç."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 2,
+   "name": "Alttaki Otomasyon sekmesine geç",
+   "text": "Alttaki Otomasyon sekmesine geç."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 3,
+   "name": "Sağ üstteki + ile yeni otomasyon aç",
+   "text": "Sağ üstteki + ile yeni otomasyon aç."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 4,
+   "name": "Tetikleyici olarak Mesaj'ı seç",
+   "text": "Tetikleyici olarak Mesaj'ı seç."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 5,
+   "name": "Mesaj İçeriği'ne operatörünün %80 uyarısındaki ifadeyi yaz",
+   "text": "Mesaj İçeriği'ne operatörünün %80 uyarısındaki ifadeyi yaz. Vodafone örneği: hakkinizin %80"
+  },
+  {
+   "@type": "HowToStep",
+   "position": 6,
+   "name": "Hemen Çalıştır'ı işaretle (çalıştırmadan önce sorma kapalı)",
+   "text": "Hemen Çalıştır'ı işaretle (çalıştırmadan önce sorma kapalı)."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 7,
+   "name": "Hücresel Veriyi Ayarla eylemini ekle ve Kapalı yap",
+   "text": "Hücresel Veriyi Ayarla eylemini ekle ve Kapalı yap."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 8,
+   "name": "Bildirim Göster eylemini ekle: \"Kota bitiyor, veri kapatıldı\"",
+   "text": "Bildirim Göster eylemini ekle: \"Kota bitiyor, veri kapatıldı\"."
+  }
+ ]
+}</script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "HowTo",
+ "name": "Android'de veri limiti ile mobil veriyi otomatik durdurma",
+ "description": "Fatura dönemi ve veri limitini ayarla, limit dolunca telefon mobil veriyi kapatsın.",
+ "totalTime": "PT5M",
+ "estimatedCost": {
+  "@type": "MonetaryAmount",
+  "currency": "TRY",
+  "value": "0"
+ },
+ "step": [
+  {
+   "@type": "HowToStep",
+   "position": 1,
+   "name": "Ayarlar'da Bağlantılar'a (veya Ağ ve internet) gir",
+   "text": "Ayarlar'da Bağlantılar'a (veya Ağ ve internet) gir."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 2,
+   "name": "Veri kullanımı'na dokun",
+   "text": "Veri kullanımı'na dokun."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 3,
+   "name": "Fatura dönemi ayarını aç",
+   "text": "Fatura dönemi ayarını aç."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 4,
+   "name": "Dönem başlangıcını fatura kesim gününe eşitle",
+   "text": "Dönem başlangıcını fatura kesim gününe eşitle."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 5,
+   "name": "Veri limitini aç, paketinden biraz düşük koy (20 GB paket için 19 GB)",
+   "text": "Veri limitini aç, paketinden biraz düşük koy (20 GB paket için 19 GB)."
+  },
+  {
+   "@type": "HowToStep",
+   "position": 6,
+   "name": "Limit dolunca telefon mobil veriyi kendisi keser",
+   "text": "Limit dolunca telefon mobil veriyi kendisi keser."
+  }
+ ]
+}</script>
 </head>
 <body>
 
@@ -297,7 +484,7 @@ body>main>footer{margin:48px 0 40px;padding-top:20px;border-top:1px solid var(--
 
 <section id="karsilastir">
   <div class="k">Karşılaştır</div>
-  <h2 class="s">Operatörler aşımda ne yapıyor?</h2>
+  <h2 class="s">Aşım ücreti ne kadar? Operatörleri karşılaştır</h2>
   <p class="sub">Resmi tabloyu yayımlayanı "Resmi", yayımlamayanı kullanıcıların faturalarına göre "Kullanıcı bildirimi" olarak işaretledik.</p>
 
   <div class="ops">
@@ -369,7 +556,7 @@ body>main>footer{margin:48px 0 40px;padding-top:20px;border-top:1px solid var(--
 
 <section id="ucret">
   <div class="k">Durdurmak da paralı</div>
-  <h2 class="s">Aşımı durdurmak için de para isteniyor.</h2>
+  <h2 class="s">Aşım kapatma ücretli mi?</h2>
   <p class="sub">Operatörün "durma" özelliği aylık ücretli bir ek hizmet olarak sunulabiliyor. Aynı işi telefonun ücretsiz yapıyor.</p>
   <div class="vs">
     <div class="box no">
@@ -392,7 +579,7 @@ body>main>footer{margin:48px 0 40px;padding-top:20px;border-top:1px solid var(--
 
 <section id="durdur">
   <div class="k">Durdur</div>
-  <h2 class="s">Aşımı kendin durdur</h2>
+  <h2 class="s">İnternet bitince otomatik durdurma nasıl yapılır?</h2>
   <p class="sub">Uygulama yok, üyelik yok, ücret yok. Telefonun, kota dolmadan mobil veriyi kendisi kapatır. Adımları izle, kendi telefonunda uygula.</p>
   <div class="tabs" role="tablist" aria-label="Telefonun">
     <button type="button" role="tab" aria-selected="true" aria-controls="p-ios" id="t-ios">iPhone</button>
@@ -446,25 +633,44 @@ body>main>footer{margin:48px 0 40px;padding-top:20px;border-top:1px solid var(--
 
 <section id="haklar">
   <div class="k">Hakların</div>
-  <h2 class="s">Operatörü ara, kalıcı kapat</h2>
-  <div class="script box">
-    <h3>Operatörü ararken bunu oku</h3>
-    <p id="scriptText">"Hattıma paket bittiğinde otomatik ek paket veya ücretli aşım tanımlanmasını istemiyorum. Paket bittiğinde internetim dursun. Bunu ücretsiz kapatın ve fatura üst sınırımı tanımlayın. İşlemin kayıt numarasını alabilir miyim?"</p>
-    <button class="copy" id="copyBtn" type="button">Metni kopyala</button>
-  </div>
+  <h2 class="s">Aşım kapatma ve aşım ücreti iadesi</h2>
+  <h3 class="part">Yasal hakların</h3>
+  <p class="sub">BTK düzenlemesine göre sahip olduğun haklar. <a data-u="sources.btk" href="https://www.btk.gov.tr/4-5g-faturami-nasil-etkiler" rel="nofollow noopener">Kaynak: BTK</a></p>
   <div class="cards3">
     <div class="card box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a6 6 0 0112 0c0 6 2 7 2 7H4s2-1 2-7M10 20h4"/></svg><h3>%80 ve %100 uyarısı</h3><p>BTK düzenlemesine göre operatör, paketinin %80'inde ve %100'ünde sana bildirim göndermek zorunda.</p></div>
-    <div class="card box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M12 9v11M8 13l4-4 4 4"/></svg><h3>Fatura üst sınırı</h3><p>Faturana bir üst sınır koyma hakkın var. Operatöründen tanımlamasını iste.</p></div>
-    <div class="card box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v12H10l-5 4zM9 9h6M9 12h4"/></svg><h3>İtiraz</h3><p>Onay vermediğin paket için yazılı itiraz et, kayıt numarası al. Sonuç yoksa BTK'ya şikayet et.</p></div>
+    <div class="card box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M12 9v11M8 13l4-4 4 4"/></svg><h3>Fatura üst sınırı</h3><p>BTK düzenlemesine göre faturana bir üst sınır koyma seçeneğin var. Operatöründen tanımlamasını iste.</p></div>
+    <div class="card box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v12H10l-5 4zM9 9h6M9 12h4"/></svg><h3>Aşım ücreti iadesi</h3><p>Onay vermediğin paket için operatöre yazılı itiraz et, kayıt numarası al. Sonuç yoksa BTK'ya şikayet et. İade garanti değil.</p></div>
+  </div>
+  <h3 class="part" style="margin-top:36px">Olması gereken ama çoğu operatörde olmayan: ücretsiz aşım durdurma</h3>
+  <p class="sub">Ücretsiz aşım durdurma için genel bir yasal hak yok. Çoğu operatör bunu ücretli ek hizmet olarak satıyor (Vodafone bize ayda <span data-k="durmaFee.offer">119</span> TL teklif etti) veya yalnızca bazı gruplara ya da kampanyalara ücretsiz veriyor. AşımDurdur'un telefon tarafındaki ücretsiz yöntemi tam bu yüzden var. Operatörü ararken talep et, hak diye isteme.</p>
+  <div class="script box">
+    <h3>Operatörü ararken bunu söyle (talep)</h3>
+    <p id="scriptText">"Hattımda paket bittiğinde otomatik ek paket veya ücretli aşım tanımlanmasını istemiyorum. Paket bitince internetimin ücretsiz durmasını sağlayabilir misiniz? Bu ücretliyse ücretini ve koşullarını yazılı iletin. Ayrıca fatura üst sınırı tanımlamak istiyorum. İşlemin kayıt numarasını alabilir miyim?"</p>
+    <button class="copy" id="copyBtn" type="button">Metni kopyala</button>
+  </div>
+</section>
+
+<section id="operator">
+  <div class="k">Operatörüne göre</div>
+  <h2 class="s">Operatörüne göre aşım kapatma</h2>
+  <p class="sub">Operatörünün aşım ücretini, kapatma yolunu ve iade adımlarını ayrı sayfada topladık.</p>
+  <div class="cards3">
+    <a class="opl box" href="/vodafone-asim-kapatma/"><h3>Vodafone</h3><p>Aşım ücreti, durdurma ve iade</p></a>
+    <a class="opl box" href="/turkcell-asim-kapatma/"><h3>Turkcell</h3><p>Aşım ücreti, durdurma ve iade</p></a>
+    <a class="opl box" href="/turk-telekom-asim-kapatma/"><h3>Türk Telekom</h3><p>Aşım ücreti, durdurma ve iade</p></a>
   </div>
 </section>
 
 <section>
   <h2 class="s">Sık sorulanlar</h2>
   <div class="faq">
+    <details><summary>Aşım ücreti nedir, ne kadar?</summary><p>Paketin bittikten sonra kullandığın internet, dakika veya SMS için faturana eklenen ücrettir. Türk Telekom resmi tablosunda çoğu tarifede her <span data-k="tt.typicalMb">100</span> MB için <span data-k="tt.typicalPrice">100</span> TL, aylık tavan <span data-k="tt.capMin">460</span> ile <span data-k="tt.capMax">1.000</span> TL. Turkcell ve Vodafone için resmi aşım tablosu bulamadık; kullanıcılar otomatik tanımlanan ek paketler bildiriyor.</p></details>
+    <details><summary>Aşım ücreti iade alınır mı?</summary><p>Garanti yok, sonuç operatöre ve olaya göre değişir. Onay vermediğin bir paket veya ücret için operatöre yazılı itiraz et ve kayıt numarası al. Sonuç alamazsan BTK'ya şikayet et.</p></details>
+    <details><summary>Akıllı aşım paketi nedir, ücretli mi?</summary><p>Kullanıcıların bildirdiğine göre Vodafone, paket bitince hatta otomatik bir aşım paketi tanımlayabiliyor (bildirilen: <span data-k="vodafone.pkgMb">500</span> MB için <span data-k="vodafone.pkgMin">175</span> ile <span data-k="vodafone.pkgMax">300</span> TL) ve bu paket ücretli. Resmi bir fiyat tablosu bulamadık. Hattında tanımlı mı ve nasıl kapatılır, operatörüne sor.</p></details>
+    <details><summary>Aşım durdurma ücretsiz mi?</summary><p>Genelde değil. Genel bir yasal hak yok; çoğu operatör aşım durdurmayı ücretli ek hizmet olarak satıyor veya yalnızca bazı gruplara ya da kampanyalara ücretsiz veriyor. Vodafone kullanıcıları ayda <span data-k="durmaFee.reportedMin">49</span> ile <span data-k="durmaFee.reportedMax">99</span> TL bildirdi; bize <span data-k="durmaFee.offer">119</span> TL teklif edildi. Resmi liste fiyatı bulamadık. Telefonundaki ücretsiz ayarlar aynı işi görür; adımlar yukarıda.</p></details>
+    <details><summary>İnternet bitince otomatik durdurma nasıl yapılır?</summary><p>iPhone'da Kestirmeler uygulamasında, operatörünün %80 uyarı mesajı gelince hücresel veriyi kapatan bir otomasyon kur. Android'de Ayarlar'dan fatura dönemini ve veri limitini ayarla; limit dolunca telefon mobil veriyi kapatır. Adımlar yukarıdaki animasyonlu rehberde. Bu bir garanti değil, kalıcı çözüm operatörün otomatik paketini kapatması.</p></details>
     <details><summary>Rakamlar güncel mi?</summary><p>Türk Telekom rakamları operatörün resmi duyurusundan, <span data-k="lastChecked">6 Aralık 2026</span>'da kontrol edildi. Turkcell ve Vodafone için resmi bir aşım tablosu bulamadık; gösterilen tutarlar kullanıcıların bildirdiği faturalar.</p></details>
     <details><summary>SMS'lerimi görüyor musunuz?</summary><p>Hayır. Otomasyon tamamen telefonunda çalışır, bu sayfaya hiçbir şey gönderilmez.</p></details>
-    <details><summary>Hangi operatör daha iyi?</summary><p>Aşım tarafında önemli olan, kaç TL'de durduğun ve aşımı kapatabilip kapatamadığın. Tavanı açıkça yazılı tarife, otomatik paket tanımlayan tarifeden daha öngörülebilir.</p></details>
   </div>
 
   <h2 class="s" style="margin-top:44px;font-size:1.15rem">Kaynaklar</h2>
