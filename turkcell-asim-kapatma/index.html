@@ -263,7 +263,7 @@ ol.plain li{margin:6px 0}
    "name": "Turkcell aşım ücreti ne kadar?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Turkcell için resmi bir aşım tablosu bulamadık. Turkcell'in ek paket sayfasında 1 GB ek paket 130 TL. Bir kullanıcı 1.040 TL aşım ücreti bildirdi. Hattındaki koşulu Turkcell'e sor."
+    "text": "Turkcell'in resmi duyurusuna göre paket bitince yurt içi internet her 1 GB için 130 TL ücretleniyor. Bu en fazla 10 kez tekrarlanıyor, sonra internet duruyor; devam etmek için SMS ile onay gerekiyor. Fiyat, aboneliğinin başladığı tarihe ve taahhüdüne göre farklı olabilir; hattındaki koşulu Turkcell'e sor."
    }
   },
   {
@@ -271,7 +271,7 @@ ol.plain li{margin:6px 0}
    "name": "Turkcell aşım nasıl kapatılır?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Telefonunda veri limiti koyabilir veya Turkcell'i arayıp paket bitince otomatik ek paket tanımlanmamasını isteyebilirsin. Adımlar bu sayfada."
+    "text": "Turkcell'in ücretsiz Akıllı Fatura servisini açtırabilirsin; Turkcell'e göre paket bitince kullanımını kısıtlayıp durduruyor. Ayrıca telefonunda veri limiti koyabilirsin. Adımlar bu sayfada."
    }
   },
   {
@@ -279,7 +279,7 @@ ol.plain li{margin:6px 0}
    "name": "Turkcell aşım ücreti iadesi nasıl istenir?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "İade garanti değil. Onay vermediğin paket veya ücret için Turkcell'e yazılı itiraz et ve kayıt numarası al. Sonuç yoksa BTK'ya şikayet et."
+    "text": "İade garanti değil. BTK düzenlemesine göre %80 ve %100 uyarıları eksik veya geç gönderildiyse ya da hiç gönderilmediyse abone sorumlu tutulmaz. Onay vermediğin paket veya ücret için Turkcell'e yazılı itiraz et ve kayıt numarası al. Sonuç yoksa BTK'ya şikayet et."
    }
   }
  ]
@@ -294,7 +294,7 @@ ol.plain li{margin:6px 0}
 
 <header class="dark"><div class="wrap">
   <h1 style="font-size:clamp(1.8rem,7.4vw,2.9rem)">Turkcell aşım kapatma: otomatik ek paketi durdur</h1>
-  <p class="lead">Turkcell kullanıcıları paket bitince otomatik ek paket tanımlandığını bildiriyor. Ücretleri, ücretsiz durdurma yolunu ve iade adımlarını gör.</p>
+  <p class="lead">Turkcell'de paket bitince internet 1 GB'lık dilimlerle ücretleniyor. Ücretleri, ücretsiz Akıllı Fatura servisini, telefonla durdurma yolunu ve iade adımlarını gör.</p>
   <div class="ctas">
     <a class="btn" href="/#durdur">Animasyonlu rehber</a>
     <a class="btn ghost" href="/">Ana sayfa</a>
@@ -307,14 +307,15 @@ ol.plain li{margin:6px 0}
   <div class="k">Turkcell</div>
   <h2 class="s">Turkcell aşım ücreti: paket bitince ne oluyor?</h2>
   <div class="box" style="margin-top:18px">
-    <span class="badge usr">Kullanıcı bildirimi</span>
-    <p class="price"><span data-k="turkcell.addon1gb">130</span> TL<small>1 GB ek paketin Turkcell sayfasındaki fiyatı (resmi)</small></p>
+    <span class="badge off">Resmi duyuru</span>
+    <p class="price"><span data-k="turkcell.overage1gb">130</span> TL<small>paket bittikten sonra her 1 GB için</small></p>
     <ul class="facts">
-      <li><span>Otomatik ek paket</span><span class="yes">Kullanıcılar bildiriyor</span></li>
-      <li><span>Bildirilen en yüksek aşım faturası</span><span><span data-k="turkcell.maxReported">1.040</span> TL</span></li>
-      <li><span>Resmi aşım tablosu</span><span>Bulunamadı</span></li>
+      <li><span>Tekrar sınırı</span><span><span data-k="turkcell.overageTimes">10</span> kez, sonra internet durur</span></li>
+      <li><span>Önceden alınan 1 GB ek paket</span><span>130 TL, 1 hafta</span></li>
+      <li><span>Ücretsiz durdurma</span><span>Akıllı Fatura (kampanya, 31 Aralık 2028'e kadar)</span></li>
+      <li><span>Bildirilen bir aşım ücreti</span><span>1.040 TL</span></li>
     </ul>
-    <p class="src" style="margin-top:12px">Ek paket fiyatı <span class="badge off">Resmi</span> Turkcell sayfasından. Aşım faturası tutarı <span class="badge usr">Kullanıcı bildirimi</span>. Hattında hangi koşulun geçerli olduğunu Turkcell'e sor.</p>
+    <p class="src" style="margin-top:12px">Aşım ücreti, ek paket ve Akıllı Fatura bilgisi <span class="badge off">Resmi</span> Turkcell sayfalarından. 1.040 TL tutarı <span class="badge usr">Kullanıcı bildirimi</span>. Fiyat, aboneliğinin başladığı tarihe ve taahhüdüne göre farklı olabilir; hattındaki koşulu Turkcell'e sor.</p>
   </div>
 </section>
 
@@ -326,16 +327,17 @@ ol.plain li{margin:6px 0}
     <div class="box"><h3>iPhone</h3>
     <ol class="steps">
       <li data-n="1"><b>Kestirmeler</b> uygulamasını aç, <b>Otomasyon</b> sekmesinden <b>+</b> ile yeni otomasyon oluştur.</li>
-      <li data-n="2">Tetikleyici olarak <b>Mesaj</b>'ı seç. <b>Mesaj İçeriği</b>'ne operatörünün %80 uyarısındaki ifadeyi yaz.</li>
-      <li data-n="3"><b>Hemen Çalıştır</b>'ı işaretle, <b>Hücresel Veriyi Ayarla</b> eylemini ekleyip <b>Kapalı</b> yap.</li>
+      <li data-n="2">Tetikleyici olarak <b>Mesaj</b>'ı seç. <b>İleti İçeriği</b>'ne operatörünün %80 uyarısındaki ifadeyi yaz.</li>
+      <li data-n="3"><b>Çalıştırmadan Önce Sor</b>'u kapat (bazı iOS sürümlerinde <b>Hemen Çalıştır</b>'ı seç), <b>Hücresel Veriyi Ayarla</b> eylemini ekleyip <b>Kapalı</b> yap.</li>
     </ol></div>
     <div class="box"><h3>Android</h3>
     <ol class="steps">
       <li data-n="1"><b>Ayarlar</b>, <b>Bağlantılar</b> (veya <b>Ağ ve internet</b>), <b>Veri kullanımı</b>.</li>
       <li data-n="2"><b>Fatura dönemi</b>ni kesim gününe eşitle, <b>Veri limiti</b>ni paketinden biraz düşük koy.</li>
-      <li data-n="3">Limit dolunca telefon mobil veriyi kendisi keser. Menü adları telefon markasına göre değişir.</li>
+      <li data-n="3">Limit dolunca telefon mobil veriyi kendisi keser.</li>
     </ol></div>
   </div>
+  <p class="src" style="margin-top:12px">Menü adları telefon markasına, iOS veya Android sürümüne göre değişebilir.</p>
   <div class="warn">
     <h3>Bilmen gerekenler</h3>
     <ul>
@@ -350,12 +352,12 @@ ol.plain li{margin:6px 0}
   <div class="k">Hakların</div>
   <h2 class="s">Turkcell aşım kapatma: hakların ve talebin</h2>
   <h3 class="part">Yasal hakların</h3>
-  <p class="sub">BTK düzenlemesine göre operatör paketinin %80'inde ve %100'ünde sana bildirim göndermek zorunda ve faturana bir üst sınır koyma seçeneğin var. <a href="https://www.btk.gov.tr/4-5g-faturami-nasil-etkiler" rel="nofollow noopener">Kaynak: BTK</a></p>
-  <h3 class="part">Olması gereken ama çoğu operatörde olmayan: ücretsiz aşım durdurma</h3>
-  <p class="sub">Ücretsiz aşım durdurma için genel bir yasal hak yok. Çoğu operatör bunu ücretli ek hizmet olarak satıyor veya yalnızca bazı gruplara ya da kampanyalara ücretsiz veriyor. Bu yüzden telefon tarafındaki ücretsiz yöntem var. Turkcell'i ararken talep et, hak diye isteme.</p>
+  <p class="sub">BTK düzenlemesine göre operatör, paketinin %80'ine ve %100'üne ulaştığında sana bildirim göndermek zorunda. Faturan 100 TL'ye veya seçtiğin başka bir tutara ulaşınca da haber vermek zorunda (fatura üst sınırı uyarısı); tarifenin aylık ücreti 100 TL'yi geçiyorsa tutarı kendin seçmelisin. Bu bir uyarıdır, düzenleme yurt içinde kullanımı durdurmayı öngörmüyor. <a href="https://tuketici.btk.gov.tr/haberler/kullanim-miktari-sinirli-hizmetler-ile-fatura-ust-sinir-uygulamasina-iliskin-usul-ve-esaslar" rel="nofollow noopener">Kaynak: BTK</a></p>
+  <h3 class="part">Turkcell'de ücretsiz aşım durdurma: Akıllı Fatura</h3>
+  <p class="sub">Turkcell, Akıllı Fatura servisini ücretsiz sunuyor (kampanya, 31 Aralık 2028'e kadar geçerli). Turkcell'e göre paket bitince kullanımını kısıtlayıp durduruyor, faturana ek ücret yansımıyor. Hattında açık mı, Turkcell'e sor. Telefon tarafındaki ücretsiz yöntem de ek güvence olarak çalışır.</p>
   <div class="script box">
     <h3>Operatörü ararken bunu söyle (talep)</h3>
-    <p>"Hattımda paket bittiğinde otomatik ek paket veya ücretli aşım tanımlanmasını istemiyorum. Paket bitince internetimin ücretsiz durmasını sağlayabilir misiniz? Bu ücretliyse ücretini ve koşullarını yazılı iletin. Ayrıca fatura üst sınırı tanımlamak istiyorum. İşlemin kayıt numarasını alabilir miyim?"</p>
+    <p>"Hattımda paket bittiğinde otomatik ek paket veya ücretli aşım tanımlanmasını istemiyorum. Akıllı Fatura servisini hattımda açabilir misiniz? Bu ücretliyse ücretini ve koşullarını yazılı iletin. Ayrıca fatura üst sınırı uyarısı için bir tutar belirlemek istiyorum. İşlemin kayıt numarasını alabilir miyim?"</p>
   </div>
 </section>
 
@@ -366,18 +368,18 @@ ol.plain li{margin:6px 0}
     <ol class="plain">
       <li>Faturandaki aşım veya otomatik paket kalemini not et, onay vermediysen bunu yaz.</li>
       <li>Turkcell'e yazılı itiraz gönder ve işlemin <b>kayıt numarasını</b> al.</li>
-      <li>Cevap gelmezse veya olumsuzsa BTK'ya şikayet et, kayıt numaranı ekle.</li>
+      <li>Cevap gelmezse veya olumsuzsa <a href="https://tuketicisikayet.btk.gov.tr/" rel="nofollow noopener">BTK'ya şikayet et</a>, kayıt numaranı ekle.</li>
     </ol>
-    <p class="src" style="margin-top:12px">İade garanti değil. Sonuç operatöre ve olaya göre değişir. Hangi kanaldan yazılı itiraz edeceğini Turkcell'e sor.</p>
+    <p class="src" style="margin-top:12px">BTK düzenlemesine göre %80 ve %100 uyarıları eksik veya geç gönderildiyse ya da hiç gönderilmediyse abone sorumlu tutulmaz. İade garanti değil. Sonuç operatöre ve olaya göre değişir. Hangi kanaldan yazılı itiraz edeceğini Turkcell'e sor.</p>
   </div>
 </section>
 
 <section>
   <h2 class="s">Turkcell hakkında sık sorulanlar</h2>
   <div class="faq">
-    <details><summary>Turkcell aşım ücreti ne kadar?</summary><p>Turkcell için resmi bir aşım tablosu bulamadık. Turkcell'in ek paket sayfasında 1 GB ek paket 130 TL. Bir kullanıcı 1.040 TL aşım ücreti bildirdi. Hattındaki koşulu Turkcell'e sor.</p></details>
-    <details><summary>Turkcell aşım nasıl kapatılır?</summary><p>Telefonunda veri limiti koyabilir veya Turkcell'i arayıp paket bitince otomatik ek paket tanımlanmamasını isteyebilirsin. Adımlar bu sayfada.</p></details>
-    <details><summary>Turkcell aşım ücreti iadesi nasıl istenir?</summary><p>İade garanti değil. Onay vermediğin paket veya ücret için Turkcell'e yazılı itiraz et ve kayıt numarası al. Sonuç yoksa BTK'ya şikayet et.</p></details>
+    <details><summary>Turkcell aşım ücreti ne kadar?</summary><p>Turkcell'in resmi duyurusuna göre paket bitince yurt içi internet her 1 GB için 130 TL ücretleniyor. Bu en fazla 10 kez tekrarlanıyor, sonra internet duruyor; devam etmek için SMS ile onay gerekiyor. Fiyat, aboneliğinin başladığı tarihe ve taahhüdüne göre farklı olabilir; hattındaki koşulu Turkcell'e sor.</p></details>
+    <details><summary>Turkcell aşım nasıl kapatılır?</summary><p>Turkcell'in ücretsiz Akıllı Fatura servisini açtırabilirsin; Turkcell'e göre paket bitince kullanımını kısıtlayıp durduruyor. Ayrıca telefonunda veri limiti koyabilirsin. Adımlar bu sayfada.</p></details>
+    <details><summary>Turkcell aşım ücreti iadesi nasıl istenir?</summary><p>İade garanti değil. BTK düzenlemesine göre %80 ve %100 uyarıları eksik veya geç gönderildiyse ya da hiç gönderilmediyse abone sorumlu tutulmaz. Onay vermediğin paket veya ücret için Turkcell'e yazılı itiraz et ve kayıt numarası al. Sonuç yoksa BTK'ya şikayet et.</p></details>
   </div>
 </section>
 
@@ -393,14 +395,17 @@ ol.plain li{margin:6px 0}
   <h2 class="s" style="margin-top:44px;font-size:1.15rem">Kaynaklar</h2>
   <p class="src">Son kontrol: 6 Aralık 2026. "Resmi" etiketli bilgi operatör sayfasından, "Kullanıcı bildirimi" etiketli bilgi kullanıcı şikayetlerinden gelir.</p>
   <ul class="srcs">
-    <li><a href="https://www.turkcell.com.tr/paket-ve-tarifeler/ek-paketler" rel="nofollow noopener">Turkcell: Faturalı ek paketler</a></li>
+    <li><a href="https://www.turkcell.com.tr/hakkimizda/duyurular/tarife-paket-bitimi-sonrasi-kullanim" rel="nofollow noopener">Turkcell: Tarife Paket Bitimi Sonrası Kullanımların Ücretlendirilmesi</a></li>
+    <li><a href="https://www.turkcell.com.tr/paket-ve-tarifeler/ek-paketler/haftalik-1gb-internet-paketi" rel="nofollow noopener">Turkcell: 1 GB İnternet Paketi (haftalık)</a></li>
+    <li><a href="https://www.turkcell.com.tr/kampanyalar/mobil-hat-data-hatti-kampanyalari/mevcut-musteri/akilli-fatura" rel="nofollow noopener">Turkcell: Akıllı Fatura</a></li>
     <li><a href="https://www.sikayetvar.com/turkcell/otomatik-internet-asim-paketi-ucretlendirmesi-iptali-talebi" rel="nofollow noopener">Şikayetvar: Turkcell otomatik aşım paketi</a></li>
     <li><a href="https://www.sikayetvar.com/turkcell/turkcell-akilli-fatura-aktif-edilmedigi-icin-1040-tl-asim-ucreti-kesildi" rel="nofollow noopener">Şikayetvar: 1.040 TL aşım ücreti</a></li>
-    <li><a href="https://www.btk.gov.tr/4-5g-faturami-nasil-etkiler" rel="nofollow noopener">BTK: kota bildirimi ve fatura üst sınırı</a></li>
+    <li><a href="https://tuketici.btk.gov.tr/haberler/kullanim-miktari-sinirli-hizmetler-ile-fatura-ust-sinir-uygulamasina-iliskin-usul-ve-esaslar" rel="nofollow noopener">BTK: kota bildirimi ve fatura üst sınırı usul ve esasları</a> · <a href="https://tuketicisikayet.btk.gov.tr/" rel="nofollow noopener">BTK şikayet</a></li>
+    <li>Android veri sınırı: <a href="https://support.google.com/pixelphone/answer/2819524?hl=tr" rel="nofollow noopener">Google Yardım</a> · iPhone otomasyon: <a href="https://support.apple.com/tr-tr/guide/shortcuts/apd602971e63/ios" rel="nofollow noopener">Apple Destek</a></li>
   </ul>
 </section>
 
-<footer>AşımDurdur'u hazırlayan kullanıcı</footer>
+<footer>AşımDurdur bağımsız bir tüketici rehberidir; hiçbir mobil operatörle, Apple veya Google ile bağlantılı değildir. Marka adları yalnızca karşılaştırma amacıyla kullanılmıştır. Fiyatlar bilgi amaçlıdır.</footer>
 </main>
 <!-- Cloudflare Web Analytics (cookieless, public site token) --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d2fd32b560d54017a85a75d06032b2ea"}'></script>
 </body>
