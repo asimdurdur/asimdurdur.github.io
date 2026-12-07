@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Aşım Ücreti İadesi ve İptali: İtiraz, BTK Şikayeti | AşımDurdur</title>
+<meta name="description" content="Aşım ücreti iadesi, iptali ve faturaya itiraz: operatöre yazılı itiraz, BTK şikayeti, hakem heyeti ve kopyalanabilir itiraz metni. İade garanti değil.">
+<link rel="canonical" href="https://asimdurdur.github.io/asim-ucreti-iade/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AşımDurdur">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://asimdurdur.github.io/asim-ucreti-iade/">
+<meta property="og:title" content="Aşım Ücreti İadesi ve İptali: İtiraz, BTK Şikayeti | AşımDurdur">
+<meta property="og:description" content="Aşım ücreti iadesi, iptali ve faturaya itiraz: operatöre yazılı itiraz, BTK şikayeti, hakem heyeti ve kopyalanabilir itiraz metni. İade garanti değil.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Aşım Ücreti İadesi ve İptali: İtiraz, BTK Şikayeti | AşımDurdur">
+<meta name="twitter:description" content="Aşım ücreti iadesi, iptali ve faturaya itiraz: operatöre yazılı itiraz, BTK şikayeti, hakem heyeti ve kopyalanabilir itiraz metni. İade garanti değil.">
+<style>
+:root{
+  --bg:#f5f6f8;--surface:#fff;--surface2:#ebeef2;--ink:#12161c;--mute:#535e6c;--line:#dde2e8;
+  --acc:#0a7458;--acc-ink:#fff;--bad:#c22b2b;--bad-soft:#fdeceb;--ok-soft:#e1f3ec;--warn-soft:#fff3d1;--warn-ink:#765300;
+  --h-bg:#0d1218;--h-surface:#172029;--h-ink:#f4f6f8;--h-mute:#aeb8c3;--h-line:#2c3744;--h-bad:#ff6f61;--h-ok:#43d3a6;--h-okink:#06150f;
+  --frame:#1a212a;--r:18px;--shadow:0 1px 2px rgba(16,24,40,.05),0 6px 20px rgba(16,24,40,.06)
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#0d1218;--surface:#161e27;--surface2:#212c37;--ink:#f0f3f5;--mute:#a5afba;--line:#2c3744;
+  --acc:#43d3a6;--acc-ink:#06150f;--bad:#ff7669;--bad-soft:#2e1b1a;--ok-soft:#12291f;--warn-soft:#2c2513;--warn-ink:#edca66;
+  --frame:#3d4a59;--shadow:none
+}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+body{font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+.wrap{max-width:1040px;margin:auto;padding:0 16px}
+a{color:var(--acc);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+.dark :focus-visible{outline-color:#fff}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.15;text-wrap:balance}
+/* top bar and hero are always dark */
+.dark{background:var(--h-bg);color:var(--h-ink)}
+nav{position:sticky;top:0;z-index:5;border-bottom:1px solid var(--h-line)}
+nav .wrap{display:flex;align-items:center;gap:6px;height:56px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.05rem;color:var(--h-ink);text-decoration:none;margin-right:auto}
+.brand svg{width:24px;height:24px;flex:none}
+nav a.l{color:var(--h-mute);text-decoration:none;font-size:.92rem;font-weight:600;padding:10px}
+nav a.l:hover{color:var(--h-ink)}
+nav a.go,nav a.go:hover{color:var(--h-okink);background:var(--h-ok);border-radius:99px;padding:8px 14px;margin-left:6px}
+@media(max-width:640px){nav a.h{display:none}}
+header{padding:32px 0 40px}
+.hero{display:grid;gap:28px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:700;color:var(--h-bad);background:rgba(255,111,97,.12);border-radius:99px;padding:6px 12px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--h-bad)}
+h1{font-size:clamp(2.05rem,8.6vw,3.4rem);line-height:1.05;letter-spacing:-.035em;margin-top:14px}
+h1 em{font-style:normal;color:var(--h-bad)}
+.lead{color:var(--h-mute);font-size:1.06rem;margin-top:14px;max-width:46ch}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 16px;border-radius:14px;background:var(--h-ok);color:var(--h-okink);font-weight:800;text-decoration:none;border:2px solid var(--h-ok);flex:1 1 auto;white-space:nowrap}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--h-ink);border-color:var(--h-line)}
+.proof{margin-top:24px;padding-top:18px;border-top:1px solid var(--h-line)}
+.proof p{font-size:.88rem;color:var(--h-mute);margin-top:8px}
+.bills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.bills a{color:var(--h-bad);font-weight:800;font-size:1.2rem;letter-spacing:-.02em;text-decoration:none;border:1px solid var(--h-line);background:var(--h-surface);border-radius:12px;padding:8px 12px;white-space:nowrap;line-height:1.2}
+.bills a:hover{border-color:var(--h-bad)}
+/* hero price gap */
+.gap{background:var(--h-surface);border:1px solid var(--h-line);border-radius:22px;padding:20px}
+.gap h2{font-size:.9rem;font-weight:700;color:var(--h-mute);letter-spacing:0}
+.g{margin-top:18px}
+.g .t{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.g .lbl{font-size:.95rem;font-weight:700;line-height:1.3}
+.g .lbl small{display:block;color:var(--h-mute);font-weight:400;font-size:.8rem;margin-top:2px}
+.g .v{font-size:1.5rem;font-weight:800;letter-spacing:-.02em;white-space:nowrap;line-height:1.1;text-align:right}
+.g .v small{display:block;font-size:.72rem;font-weight:600;letter-spacing:0;color:var(--h-mute)}
+.g.bad .v{font-size:2.1rem;color:var(--h-bad)}
+.g.ok .v{color:var(--h-ok)}
+.bar{height:14px;border-radius:99px;margin-top:10px;background:var(--h-bad)}
+.g.ok .bar{width:13%;background:var(--h-ok)}
+.x8{display:flex;align-items:center;gap:14px;margin-top:20px;padding-top:18px;border-top:1px solid var(--h-line)}
+.x8 b{flex:none;font-size:.8rem;font-weight:800;color:var(--h-okink);background:var(--h-bad);border-radius:12px;padding:8px 12px;line-height:1.1;text-align:center}
+.x8 b span{display:block;white-space:nowrap;font-size:1.6rem;letter-spacing:-.03em}
+.x8 p{font-size:.95rem}
+.gap .src{color:var(--h-mute);margin-top:14px}
+@media(min-width:900px){
+  header{padding:60px 0 68px}
+  .hero{grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  .btn{flex:0 0 auto;padding:0 22px}
+  .gap{padding:28px}
+}
+/* sections */
+section{padding:52px 0 0}
+.k{font-size:.8rem;font-weight:800;color:var(--acc);letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+h2.s{font-size:clamp(1.55rem,5.4vw,2.1rem)}
+.sub{color:var(--mute);margin-top:10px;max-width:62ch}
+.src{color:var(--mute);font-size:.8rem;line-height:1.45}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--shadow)}
+@media(min-width:700px){.box{padding:24px}section{padding-top:72px}}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:99px;white-space:nowrap}
+.badge.off{background:var(--ok-soft);color:var(--acc)}
+.badge.usr{background:var(--warn-soft);color:var(--warn-ink)}
+.dark .badge.usr{background:#2c2513;color:#edca66}
+/* operator cards */
+.ops,.vs,.cards3{display:grid;gap:12px;margin-top:22px}
+@media(min-width:820px){.ops,.cards3{grid-template-columns:repeat(3,1fr);gap:16px}.vs{grid-template-columns:1fr 1fr;gap:16px}}
+.op{display:flex;flex-direction:column}
+.op .top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.op h3{font-size:1.15rem}
+.price{font-size:2rem;font-weight:800;letter-spacing:-.03em;line-height:1.1;margin-top:14px}
+.price small{display:block;font-size:.88rem;font-weight:500;color:var(--mute);letter-spacing:0;margin-top:6px;line-height:1.4}
+.facts{list-style:none;padding:0;margin-top:16px;font-size:.92rem}
+.facts li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.facts li span:first-child{color:var(--mute)}
+.facts li span:last-child{font-weight:700;text-align:right}
+.facts .yes,.vs .no .price{color:var(--bad)}
+/* calculator */
+.calc{margin-top:16px}
+.calc h3{font-size:1.2rem}
+.cgrid{display:grid;gap:20px;margin-top:18px}
+@media(min-width:820px){.cgrid{grid-template-columns:1fr 1fr;gap:32px;align-items:start}}
+.f+.f{margin-top:20px}
+.calc label{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-weight:600;font-size:.92rem;margin-bottom:8px}
+.calc label b{font-size:1.05rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+select{font:inherit;width:100%;min-height:50px;padding:0 40px 0 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23808a96' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center/12px;color:var(--ink);-webkit-appearance:none;appearance:none}
+input[type=range]{-webkit-appearance:none;appearance:none;display:block;width:100%;height:36px;background:transparent;--p:10%;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:99px;background:linear-gradient(to right,var(--bad) var(--p),var(--surface2) var(--p))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-10px;border-radius:50%;background:#fff;border:4px solid var(--bad);box-shadow:0 2px 6px rgba(0,0,0,.25)}
+input[type=range]::-moz-range-track{height:10px;border-radius:99px;background:var(--surface2)}
+input[type=range]::-moz-range-progress{height:10px;border-radius:99px;background:var(--bad)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:4px solid var(--bad)}
+.ticks{display:flex;justify-content:space-between;font-size:.75rem;color:var(--mute)}
+.out{padding:18px;border-radius:14px;background:var(--bad-soft)}
+.out .ol{font-size:.85rem;font-weight:600;color:var(--mute)}
+.out #cost{display:block;font-size:2.9rem;font-weight:800;color:var(--bad);letter-spacing:-.035em;line-height:1.1;font-variant-numeric:tabular-nums;margin-top:2px}
+.meter{height:8px;border-radius:99px;background:color-mix(in srgb,var(--bad) 18%,transparent);margin-top:12px;overflow:hidden}
+.meter i{display:block;height:100%;width:30%;border-radius:99px;background:var(--bad);transition:width .15s}
+.capl{display:flex;justify-content:space-between;font-size:.78rem;color:var(--mute);margin-top:6px}
+#why{font-size:.92rem;margin-top:10px;min-height:2.9em}
+details.more{margin-top:18px;border-top:1px solid var(--line);padding-top:6px}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--mute);border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 6px 4px 0}
+details[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px}
+details.more summary{color:var(--acc);font-size:.95rem}
+table{border-collapse:collapse;width:100%;font-size:.86rem}
+th,td{padding:9px 4px;white-space:nowrap;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--mute);font-weight:600;font-size:.78rem;white-space:normal;vertical-align:bottom}
+td:last-child{font-weight:700}
+/* paid stop feature versus free recipe */
+.vs h3{font-size:1rem;color:var(--mute);letter-spacing:0}
+.vs .yes{border-color:var(--acc)}
+.vs .yes .price{color:var(--acc)}
+.vs .badge{margin-top:14px}
+.vs p{font-size:.92rem;margin-top:6px}
+.vs .to{display:inline-block;margin-top:14px;font-weight:800}
+.story{margin-top:16px;border-left:5px solid var(--acc)}
+.story p{font-size:1.05rem;max-width:70ch}
+.story footer{margin:10px 0 0;padding:0;border:0;font-size:.85rem;color:var(--mute)}
+/* animated guide */
+.tabs{display:flex;margin-top:22px;background:var(--surface2);border-radius:14px;padding:4px;max-width:340px}
+.tabs button{flex:1;font:inherit;font-weight:700;border:0;background:transparent;color:var(--mute);min-height:44px;border-radius:10px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.14)}
+.guide{margin-top:16px}
+.gd{display:grid;gap:18px}
+.gd[hidden]{display:none}
+.ph{display:none}
+.js .ph{display:block;position:relative;width:252px;height:352px;margin:0 auto;border:8px solid var(--frame);border-radius:38px;background:var(--surface2);overflow:hidden;font-size:12.5px;line-height:1.3;box-shadow:var(--shadow)}
+.nc{position:absolute;top:8px;left:50%;width:64px;height:16px;margin-left:-32px;border-radius:99px;background:var(--frame);z-index:2}
+#p-and .ph{border-radius:24px}
+#p-and .nc{width:10px;height:10px;margin-left:-5px;top:11px}
+.sc{position:absolute;inset:0;padding:36px 10px 10px;display:flex;flex-direction:column;gap:10px;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.sc.on{opacity:1;visibility:visible}
+.st{display:flex;justify-content:space-between;align-items:center;min-height:28px;padding:0 4px}
+.st b{font-size:17px;letter-spacing:-.02em}
+.pl{font-weight:700;color:var(--acc);padding:1px 11px;font-size:20px;line-height:1.2}
+.ls{background:var(--surface);border-radius:12px;overflow:visible}
+.rw{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:40px;padding:0 10px;border-top:1px solid var(--line)}
+.rw:first-child{border-top:0}
+.rw em{font-style:normal;color:var(--mute);text-align:right;white-space:nowrap}
+.tb{margin-top:auto;display:flex;justify-content:space-around;background:var(--surface);border-radius:12px;padding:6px;font-size:10.5px;color:var(--mute)}
+.tb span{padding:5px 7px}
+.tb .a{color:var(--acc);font-weight:700}
+.hg{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 12px;padding:10px 8px}
+.hg i{aspect-ratio:1;border-radius:11px;background:var(--line)}
+.hg i.tap{background:var(--acc)}
+.hg s{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:5px;font-size:9px;font-style:normal;text-decoration:none;color:var(--ink)}
+.em{color:var(--mute);text-align:center;padding:12px}
+.nt{background:var(--surface);border-radius:12px;padding:9px 10px;border-left:3px solid var(--acc);box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.nt b{display:block}
+.us{background:var(--surface);border-radius:12px;padding:10px}
+.us i{display:block;height:6px;border-radius:9px;margin-top:7px;background:linear-gradient(to right,var(--acc) 72%,var(--line) 72%)}
+.tap{position:relative;z-index:1;background:var(--ok-soft);border-radius:10px;border-top-color:transparent;box-shadow:0 0 0 2px var(--acc)}
+.tap::before,.tap::after{content:"";position:absolute;right:8px;bottom:-8px;width:18px;height:18px;border-radius:50%;background:var(--acc)}
+.tap::before{opacity:.9;border:2px solid var(--surface)}
+.tap::after{opacity:.5;animation:tp 1.3s ease-out infinite}
+.pl.tap::before,.pl.tap::after,.hg .tap::before,.hg .tap::after{right:-9px;bottom:-9px}
+.tb .tap::before,.tb .tap::after{right:-6px;bottom:auto;top:-12px}
+@keyframes tp{0%{transform:scale(1);opacity:.6}80%,100%{transform:scale(2.4);opacity:0}}
+ol.steps{list-style:none;padding:0}
+ol.steps li{position:relative;padding:10px 12px 10px 50px;border-radius:12px;font-size:.97rem}
+ol.steps li::before{content:attr(data-n);position:absolute;left:10px;top:8px;width:28px;height:28px;border-radius:50%;background:var(--acc);color:var(--acc-ink);display:grid;place-items:center;font-weight:800;font-size:.88rem}
+.js li{cursor:pointer;color:var(--mute)}
+.js li::before{background:var(--surface2);color:var(--mute)}
+.js li.on{color:var(--ink);background:var(--ok-soft)}
+.js li.on::before{background:var(--acc);color:var(--acc-ink)}
+.gs{display:flex;flex-direction:column}
+.ctl{order:-1;display:grid;grid-template-columns:1fr auto 1fr;gap:8px;margin-bottom:14px;align-items:center}
+.dots{grid-column:1/-1;display:flex;justify-content:center}
+.dots button{width:28px;height:28px;border:0;background:none;padding:0;cursor:pointer}
+.dots button::before{content:"";display:block;width:8px;height:8px;margin:auto;border-radius:9px;background:var(--mute);opacity:.45;transition:width .2s}
+.dots .on::before{width:20px;background:var(--acc);opacity:1}
+.b2{font:inherit;font-weight:700;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;padding:0 12px}
+.b2.nx{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+.b2.pp{min-width:96px;font-size:.88rem;color:var(--mute)}
+code{font:600 .88em ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--surface2);padding:2px 7px;border-radius:6px;white-space:nowrap}
+.on code{background:var(--surface)}
+.note{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:.92rem;color:var(--mute)}
+.note b{color:var(--ink)}
+@media(max-width:899px) and (prefers-reduced-motion:no-preference){
+  .js ol.steps{min-height:5.9em}
+  .js li{display:none}
+  .js li.on{display:block}
+}
+@media(min-width:900px){.gd{grid-template-columns:260px 1fr;gap:44px;align-items:center}.ctl{order:0;max-width:420px;margin:12px 0 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tap::after{animation:none;opacity:0}.sc,.meter i,.dots button::before{transition:none}.pp{visibility:hidden}}
+.warn{background:var(--warn-soft);border-radius:var(--r);padding:18px;margin-top:16px}
+.warn h3{font-size:1rem;color:var(--warn-ink)}
+.warn ul{padding-left:18px;font-size:.92rem;margin-top:8px}
+.warn li{margin:6px 0}
+/* rights */
+.card{display:grid;grid-template-columns:40px 1fr;gap:4px 14px;align-items:start}
+.card svg{grid-row:span 2;width:40px;height:40px;padding:9px;border-radius:12px;background:var(--ok-soft);color:var(--acc);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.02rem;align-self:center}
+.card p{font-size:.92rem;color:var(--mute);grid-column:2}
+@media(min-width:820px){.card{grid-template-columns:1fr}.card svg{grid-row:auto;margin-bottom:8px}.card h3{align-self:auto}.card p{grid-column:1}}
+.script{margin-top:22px;border-left:5px solid var(--acc)}
+.script h3{font-size:.85rem;color:var(--acc);letter-spacing:0}
+.script p{font-size:1.05rem;margin-top:8px;max-width:70ch}
+.copy{margin-top:16px;font:inherit;font-weight:800;min-height:48px;padding:0 20px;border-radius:12px;border:0;background:var(--acc);color:var(--acc-ink);cursor:pointer;min-width:210px}
+/* faq, sources */
+.faq{margin-top:14px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{padding:16px 0;font-size:1.02rem}
+.faq p{padding:0 0 18px;color:var(--mute);max-width:70ch}
+.srcs{list-style:none;padding:0;margin-top:10px}
+.srcs li{font-size:.88rem;padding:6px 0}
+.ad{display:none;margin:40px 0 0;min-height:100px}
+body>main>footer{margin:48px 0 40px;padding-top:20px;border-top:1px solid var(--line);font-size:.82rem;color:var(--mute)}
+h3.part{font-size:1.2rem;margin-top:22px}
+a.opl{display:block;text-decoration:none;color:var(--ink)}
+a.opl h3{color:var(--acc)}
+a.opl p{margin-top:6px;font-size:.92rem;color:var(--mute)}
+a.opl:hover{border-color:var(--acc)}
+header{padding:28px 0 36px}
+ol.plain{padding-left:20px}
+ol.plain li{margin:6px 0}
+</style>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Aşım ücreti iadesi alınır mı?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "İade garanti değil. Sonuç operatöre ve olaya göre değişir. BTK düzenlemesine göre kota uyarıları eksik veya geç gönderildiyse ya da hiç gönderilmediyse abone sorumlu tutulmaz. Önce operatöre yazılı itiraz et, kayıt numarası al; sonuç yoksa BTK'ya şikayet et."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Aşım ücreti nasıl iptal ettirilir?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Faturadaki aşım kalemini not et, onay vermediysen bunu yaz ve operatöre yazılı itiraz gönder. Kayıt numarasını al. Cevap gelmezse veya olumsuzsa BTK'ya şikayet et. İptal garanti değil."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Faturaya itiraz nasıl yapılır?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Faturanda itiraz süresi ve kanalı yazıyorsa o süre içinde yazılı itiraz et. Yazmıyorsa operatörüne sor. İtirazın kayıt numarasını mutlaka al."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Tüketici Hakem Heyeti'ne ne zaman başvurulur?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Operatör ve BTK yolundan sonuç alamazsan başvurabilirsin. Ticaret Bakanlığı'na göre 2026 yılı için 186.000 TL altındaki uyuşmazlıklarda il veya ilçe tüketici hakem heyetine başvuru zorunludur. 186.000 TL ve üzerindeki uyuşmazlıklar için hakem heyetine başvurulamaz."
+   }
+  }
+ ]
+}</script>
+</head>
+<body>
+
+<nav class="dark"><div class="wrap">
+  <a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.400 9.300-8 11-4.600-1.700-8-6-8-11V5z" fill="#43d3a6"/><path d="M8 12h8" stroke="#06150f" stroke-width="2.600" stroke-linecap="round"/></svg>AşımDurdur</a>
+  <a class="l go" href="/#durdur">Aşımı durdur</a>
+</div></nav>
+
+<header class="dark"><div class="wrap">
+  <h1 style="font-size:clamp(1.8rem,7.4vw,2.9rem)">Aşım ücreti iadesi: nasıl itiraz edilir, geri alınır mı?</h1>
+  <p class="lead">Faturana yansıyan aşım ücretine sırayla nasıl itiraz edeceğini gör: operatör, BTK, hakem heyeti. Hazır itiraz metni aşağıda.</p>
+  <div class="ctas">
+    <a class="btn" href="/#durdur">Animasyonlu rehber</a>
+    <a class="btn ghost" href="/">Ana sayfa</a>
+  </div>
+</div></header>
+
+<main class="wrap">
+
+<section>
+  <div class="k">İade</div>
+  <h2 class="s">Aşım ücretine itiraz: sırayla üç adım</h2>
+  <p class="sub">Aşım ücreti veya onay vermediğin bir paket faturana yansıdıysa itiraz yolu şu sırayla ilerler. <b>İade garanti değil</b>; sonuç operatöre ve olaya göre değişir.</p>
+  <div class="warn">
+    <h3>Başlamadan önce</h3>
+    <ul>
+      <li>Faturadaki aşım veya otomatik paket kalemini, tarihini ve tutarını not et.</li>
+      <li>Onay vermediğin bir paketse bunu açıkça yaz. Gelen SMS'leri ekran görüntüsü olarak sakla.</li>
+      <li>Faturanda itiraz süresi ve kanalı yazıyorsa o süreyi kaçırma. Yazmıyorsa operatörüne sor.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="k">Adım 1</div>
+  <h2 class="s">Operatöre yazılı itiraz</h2>
+  <div class="box" style="margin-top:18px">
+    <ol class="plain">
+      <li>Operatörüne yazılı itiraz gönder. Hangi kanaldan yazılı itiraz edeceğini operatörüne sor.</li>
+      <li>İşlemin <b>kayıt numarasını</b> al.</li>
+      <li>Cevabı bekle; olumsuzsa veya cevap gelmezse Adım 2'ye geç.</li>
+    </ol>
+    <p class="src" style="margin-top:12px">BTK düzenlemesine göre kota uyarıları (%80 ve %100) ile fatura üst sınırı uyarısı eksik veya geç gönderildiyse ya da hiç gönderilmediyse abone sorumlu tutulmaz. <span class="badge off">Resmi</span> <a href="https://tuketici.btk.gov.tr/haberler/kullanim-miktari-sinirli-hizmetler-ile-fatura-ust-sinir-uygulamasina-iliskin-usul-ve-esaslar" rel="nofollow noopener">BTK sayfası</a>. Bu, iadenin olacağı anlamına gelmez.</p>
+  </div>
+  <div class="script box">
+    <h3>Kopyalanabilir itiraz metni</h3>
+    <p id="metin">"[Ad Soyad], [hat numarası]. [Fatura tarihi] tarihli faturamda [tutar] TL tutarında [aşım ücreti / otomatik aşım paketi] kalemi yer alıyor. Bu paket veya ücret için onay vermedim. Bu kaleme itiraz ediyorum ve iptal edilip tutarın iade edilmesini talep ediyorum. Kota uyarılarının (%80 ve %100) ve fatura üst sınırı uyarısının hangi tarihte gönderildiğini belgeleriyle birlikte yazılı olarak bildirmenizi, itirazıma ait kayıt numarasını iletmenizi rica ederim."</p>
+    <button class="copy" type="button" onclick="navigator.clipboard.writeText(document.getElementById('metin').textContent.replace(/^"|"$/g,'')).then(()=>{this.textContent='Kopyalandı'})">Metni kopyala</button>
+  </div>
+</section>
+
+<section>
+  <div class="k">Adım 2</div>
+  <h2 class="s">BTK'ya şikayet</h2>
+  <div class="box" style="margin-top:18px">
+    <ol class="plain">
+      <li><a href="https://tuketicisikayet.btk.gov.tr/" rel="nofollow noopener">BTK Tüketici Şikayet Bildirim Sistemi</a>'ne git. Giriş için e-Devlet istenebilir.</li>
+      <li>Operatör itirazının kayıt numarasını ve cevabını ekle.</li>
+      <li>Telefonla başvuru için BTK 120 numaralı telefon kanalına ulaşabilirsin.</li>
+    </ol>
+    <p class="src" style="margin-top:12px"><span class="badge off">Resmi</span> Şikayet sistemi ve 120 telefon kanalı <a href="https://tuketici.btk.gov.tr/" rel="nofollow noopener">BTK Tüketici sitesinde</a> yer alıyor. Sonuç garanti değil.</p>
+  </div>
+</section>
+
+<section>
+  <div class="k">Adım 3</div>
+  <h2 class="s">Tüketici Hakem Heyeti ve tüketici mahkemesi</h2>
+  <div class="box" style="margin-top:18px">
+    <span class="badge off">Resmi</span>
+    <p class="price">186.000 TL<small>2026 yılı için parasal sınır</small></p>
+    <ul class="facts">
+      <li><span>Sınırın altında</span><span>il veya ilçe hakem heyetine başvuru zorunlu</span></li>
+      <li><span>Sınır ve üzeri</span><span>hakem heyetine başvurulamaz</span></li>
+    </ul>
+    <p class="src" style="margin-top:12px">Kaynak: <a href="https://ticaret.gov.tr/tuketici/tuketici-hakem-heyetleri/tuketici-hakem-heyetlerine-iliskin-bilgilendirme-metni" rel="nofollow noopener">Ticaret Bakanlığı, Tüketici Hakem Heyetlerine İlişkin Bilgilendirme Metni</a>. Sınır yıldan yıla değişir; başvurmadan önce güncel sınırı bakanlık sayfasından kontrol et. Aynı sayfaya göre sınır ve üzerindeki uyuşmazlıklarda önce zorunlu arabuluculuğa, sonra tüketici mahkemesine (olmayan yerde asliye hukuk mahkemesine) gidilir. Bu adımlar için bir avukata veya tüketici derneğine danışabilirsin.</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="s">Sık sorulanlar</h2>
+  <div class="faq">
+    <details><summary>Aşım ücreti iadesi alınır mı?</summary><p>İade garanti değil. Sonuç operatöre ve olaya göre değişir. BTK düzenlemesine göre kota uyarıları eksik veya geç gönderildiyse ya da hiç gönderilmediyse abone sorumlu tutulmaz. Önce operatöre yazılı itiraz et, kayıt numarası al; sonuç yoksa BTK'ya şikayet et.</p></details>
+    <details><summary>Aşım ücreti nasıl iptal ettirilir?</summary><p>Faturadaki aşım kalemini not et, onay vermediysen bunu yaz ve operatöre yazılı itiraz gönder. Kayıt numarasını al. Cevap gelmezse veya olumsuzsa BTK'ya şikayet et. İptal garanti değil.</p></details>
+    <details><summary>Faturaya itiraz nasıl yapılır?</summary><p>Faturanda itiraz süresi ve kanalı yazıyorsa o süre içinde yazılı itiraz et. Yazmıyorsa operatörüne sor. İtirazın kayıt numarasını mutlaka al.</p></details>
+    <details><summary>Tüketici Hakem Heyeti'ne ne zaman başvurulur?</summary><p>Operatör ve BTK yolundan sonuç alamazsan başvurabilirsin. Ticaret Bakanlığı'na göre 2026 yılı için 186.000 TL altındaki uyuşmazlıklarda il veya ilçe tüketici hakem heyetine başvuru zorunludur. 186.000 TL ve üzerindeki uyuşmazlıklar için hakem heyetine başvurulamaz.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="k">İlgili sayfalar</div>
+  <h2 class="s">Diğer rehberler</h2>
+  <div class="cards3">
+    <a class="opl box" href="/vodafone-asim-kapatma/"><h3>Vodafone</h3><p>Aşım ücreti, durdurma ve iade</p></a>
+    <a class="opl box" href="/turkcell-asim-kapatma/"><h3>Turkcell</h3><p>Aşım ücreti, durdurma ve iade</p></a>
+    <a class="opl box" href="/turk-telekom-asim-kapatma/"><h3>Türk Telekom</h3><p>Aşım ücreti, durdurma ve iade</p></a>
+    <a class="opl box" href="/akilli-asim-paketi/"><h3>Akıllı aşım paketi</h3><p>Nedir, ücretli mi, nasıl iptal edilir</p></a>
+    <a class="opl box" href="/"><h3>Ana sayfa</h3><p>Karşılaştırma, hesaplayıcı ve rehber</p></a>
+  </div>
+
+  <h2 class="s" style="margin-top:44px;font-size:1.15rem">Kaynaklar</h2>
+  <p class="src">Son kontrol: 7 Aralık 2026. "Resmi" etiketli bilgi resmi sayfadan, "Kullanıcı bildirimi" etiketli bilgi kullanıcı şikayetlerinden gelir.</p>
+  <ul class="srcs">
+    <li><a href="https://tuketici.btk.gov.tr/haberler/kullanim-miktari-sinirli-hizmetler-ile-fatura-ust-sinir-uygulamasina-iliskin-usul-ve-esaslar" rel="nofollow noopener">BTK: kota bildirimi ve fatura üst sınırı usul ve esasları</a> <span class="badge off">Resmi</span></li>
+<li><a href="https://tuketicisikayet.btk.gov.tr/" rel="nofollow noopener">BTK Tüketici Şikayet Bildirim Sistemi</a> · <a href="https://tuketici.btk.gov.tr/" rel="nofollow noopener">BTK Tüketici sitesi (120 telefon kanalı)</a> <span class="badge off">Resmi</span></li>
+<li><a href="https://ticaret.gov.tr/tuketici/tuketici-hakem-heyetleri/tuketici-hakem-heyetlerine-iliskin-bilgilendirme-metni" rel="nofollow noopener">Ticaret Bakanlığı: Tüketici Hakem Heyetlerine İlişkin Bilgilendirme Metni (2026, 186.000 TL)</a> <span class="badge off">Resmi</span></li>
+  </ul>
+</section>
+
+<footer>AşımDurdur bağımsız bir tüketici rehberidir; hiçbir mobil operatörle, Apple veya Google ile bağlantılı değildir. Marka adları yalnızca karşılaştırma amacıyla kullanılmıştır. Fiyatlar bilgi amaçlıdır.</footer>
+</main>
+<!-- Cloudflare Web Analytics (cookieless, public site token) --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d2fd32b560d54017a85a75d06032b2ea"}'></script>
+</body>
+</html>
