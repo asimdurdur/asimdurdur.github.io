@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://asimdurdur.github.io/sitemap.xml
+Sitemap: https://yildirimmustafa.com/sitemap.xml
